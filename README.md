@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @sianland
 - 👀 I’m interested in reventar código full 24/7
-- 🌱 I’m currently learning python
 
 <!---
 sianland/sianland is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
